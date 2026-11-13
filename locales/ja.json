@@ -7,5 +7,11 @@
   "wdTagger.download.title": "モデル「{label}」をダウンロードしています",
   "wdTagger.download.body": "約 {mb} MB{runtime}。完了すると通知が出ます{reason}",
   "wdTagger.download.runtime": "（先に ONNX Runtime {version} 約 80 MB も取得）",
-  "wdTagger.download.reasonSettings": "（設定でモデルを選んだため）"
+  "wdTagger.download.reasonSettings": "（設定でモデルを選んだため）",
+  "wdTagger.settings.about.label": "モデルについて",
+  "wdTagger.settings.model.label": "使用するモデル",
+  "wdTagger.settings.model.description": "未ダウンロードのモデルを選ぶと（自動ダウンロードが ON なら）ダウンロードを始める。進捗と完了は通知センターに出る",
+  "wdTagger.settings.auto_download.label": "モデルと ONNX Runtime を初回利用時に自動でダウンロードする",
+  "wdTagger.settings.auto_download.description": "OFF のときは未ダウンロードのモデルでの実行はエラーになる",
+  "wdTagger.settings.threads.label": "推論スレッド数（0 で自動）"
 }

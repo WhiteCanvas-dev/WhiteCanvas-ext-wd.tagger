@@ -7,5 +7,11 @@
   "wdTagger.download.title": "Downloading model \"{label}\"",
   "wdTagger.download.body": "About {mb} MB{runtime}. A notification is posted when done{reason}",
   "wdTagger.download.runtime": " (ONNX Runtime {version}, about 80 MB, is fetched first)",
-  "wdTagger.download.reasonSettings": " (because the model was selected in settings)"
+  "wdTagger.download.reasonSettings": " (because the model was selected in settings)",
+  "wdTagger.settings.about.label": "About the models",
+  "wdTagger.settings.model.label": "Model",
+  "wdTagger.settings.model.description": "Selecting a model that is not downloaded yet starts the download (when automatic download is ON). Progress and completion appear in the notification center",
+  "wdTagger.settings.auto_download.label": "Download the model and ONNX Runtime automatically on first use",
+  "wdTagger.settings.auto_download.description": "When OFF, running with a model that is not downloaded fails with an error",
+  "wdTagger.settings.threads.label": "Inference threads (0 for auto)"
 }

@@ -27,15 +27,15 @@ To download ahead of time, choose the model under Settings → Extension → WD 
 
 ## Settings
 
-Change these under Settings → Extension → WD Tagger v3. The labels are shown in Japanese.
+Change these under Settings → Extension → WD Tagger v3.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| Model (使用するモデル) | Which model to use. The list shows whether each one is downloaded | WD ViT v3 |
-| Automatic download (モデルと ONNX Runtime を初回利用時に自動でダウンロードする) | Downloads the model and ONNX Runtime when first needed. When off, using a model that isn't downloaded is an error | On |
-| Threads (推論スレッド数（0 で自動）) | How many CPU threads to use. 0 decides automatically | 0 |
+| Model | Which model to use. The list shows whether each one is downloaded | WD ViT v3 |
+| Download the model and ONNX Runtime automatically on first use | Downloads the model and ONNX Runtime when first needed. When off, using a model that isn't downloaded is an error | On |
+| Inference threads (0 for auto) | How many CPU threads to use. 0 decides automatically | 0 |
 
-"About the models" (モデルについて) at the top of the settings explains the models.
+"About the models" at the top of the settings explains the models.
 
 ## Good to know
 

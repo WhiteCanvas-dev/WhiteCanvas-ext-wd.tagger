@@ -3,7 +3,7 @@
   "name": "WD Tagger v3",
   "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "runtime": "hybrid",
@@ -20,12 +20,14 @@
     "about": {
       "type": "info",
       "label": "モデルについて",
+      "labelKey": "wdTagger.settings.about.label",
       "i18nKey": "wdTagger.about",
       "collapsible": true
     },
     "model": {
       "type": "select",
       "label": "使用するモデル",
+      "labelKey": "wdTagger.settings.model.label",
       "default": "wd-vit-tagger-v3",
       "optionsFrom": {
         "api": "wd.tagger.models",
@@ -33,17 +35,21 @@
         "value": "id",
         "label": "label"
       },
-      "description": "未ダウンロードのモデルを選ぶと（自動ダウンロードが ON なら）ダウンロードを始める。進捗と完了は通知センターに出る"
+      "description": "未ダウンロードのモデルを選ぶと（自動ダウンロードが ON なら）ダウンロードを始める。進捗と完了は通知センターに出る",
+      "descriptionKey": "wdTagger.settings.model.description"
     },
     "auto_download": {
       "type": "boolean",
       "label": "モデルと ONNX Runtime を初回利用時に自動でダウンロードする",
+      "labelKey": "wdTagger.settings.auto_download.label",
       "default": true,
-      "description": "OFF のときは未ダウンロードのモデルでの実行はエラーになる"
+      "description": "OFF のときは未ダウンロードのモデルでの実行はエラーになる",
+      "descriptionKey": "wdTagger.settings.auto_download.description"
     },
     "threads": {
       "type": "number",
       "label": "推論スレッド数（0 で自動）",
+      "labelKey": "wdTagger.settings.threads.label",
       "default": 0
     }
   }
