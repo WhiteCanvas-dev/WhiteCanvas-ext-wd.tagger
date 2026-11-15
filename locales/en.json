@@ -13,5 +13,6 @@
   "wdTagger.settings.model.description": "Selecting a model that is not downloaded yet starts the download (when automatic download is ON). Progress and completion appear in the notification center",
   "wdTagger.settings.auto_download.label": "Download the model and ONNX Runtime automatically on first use",
   "wdTagger.settings.auto_download.description": "When OFF, running with a model that is not downloaded fails with an error",
-  "wdTagger.settings.threads.label": "Inference threads (0 for auto)"
+  "wdTagger.settings.threads.label": "Inference threads (0 for auto)",
+  "wdTagger.manifest.description": "Runs SmilingWolf's WD v3 taggers (Danbooru-style tag classifiers, ONNX) locally and offers them to ai-tagger as tagger:wd.*. The model and ONNX Runtime are downloaded the first time you use it (no GPU needed)."
 }
