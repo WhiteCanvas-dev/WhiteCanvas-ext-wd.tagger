@@ -1,10 +1,10 @@
 {
   "id": "wd.tagger",
   "name": "WD Tagger v3",
-  "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
+  "description": "AI Tagger のために、画像のタグをこの PC の中で推定します（WD v3）。モデルは初めて使うときにダウンロードします。GPU は要りません。",
   "descriptionKey": "wdTagger.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "runtime": "hybrid",

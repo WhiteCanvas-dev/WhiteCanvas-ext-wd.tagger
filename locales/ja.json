@@ -14,5 +14,5 @@
   "wdTagger.settings.auto_download.label": "モデルと ONNX Runtime を初回利用時に自動でダウンロードする",
   "wdTagger.settings.auto_download.description": "OFF のときは未ダウンロードのモデルでの実行はエラーになる",
   "wdTagger.settings.threads.label": "推論スレッド数（0 で自動）",
-  "wdTagger.manifest.description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。"
+  "wdTagger.manifest.description": "AI Tagger のために、画像のタグをこの PC の中で推定します（WD v3）。モデルは初めて使うときにダウンロードします。GPU は要りません。"
 }
